@@ -3,19 +3,20 @@ import { Card } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import {
   Cloud,
-  Radio,
-  Brain,
-  Code2,
+  Users,
+  Zap,
+  BookOpen,
   ExternalLink,
   Github,
   Linkedin,
   Mail,
   ArrowRight,
+  CheckCircle2,
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
 /**
- * Technical Minimalism Design System
+ * Technical Minimalism Design System for TechSight
  * - Deep slate background (#0f172a) with off-white text
  * - Electric cyan accents (#00d9ff) for interactive elements
  * - Asymmetric two-column layout on desktop
@@ -43,16 +44,16 @@ export default function Home() {
         }`}
       >
         <nav className="container flex items-center justify-between py-4">
-          <div className="text-2xl font-bold text-accent">Portfolio</div>
+          <div className="text-2xl font-bold text-accent">TechSight</div>
           <div className="flex gap-8 items-center">
-            <a href="#about" className="text-sm hover:text-accent transition-smooth">
-              About
+            <a href="#services" className="text-sm hover:text-accent transition-smooth">
+              Services
             </a>
             <a href="#expertise" className="text-sm hover:text-accent transition-smooth">
               Expertise
             </a>
-            <a href="#research" className="text-sm hover:text-accent transition-smooth">
-              Research
+            <a href="#team" className="text-sm hover:text-accent transition-smooth">
+              Leadership
             </a>
             <a href="#contact" className="text-sm hover:text-accent transition-smooth">
               Contact
@@ -78,23 +79,24 @@ export default function Home() {
             <div className="space-y-8">
               <div className="space-y-4">
                 <div className="inline-block px-4 py-2 bg-secondary rounded-full text-sm text-accent font-medium">
-                  Infrastructure & Research Engineer
+                  Enterprise Cloud & ICT Solutions
                 </div>
                 <h1 className="text-5xl md:text-6xl font-bold leading-tight">
-                  Cloud Architecture & Wireless Innovation
+                  Cloud and ICT Infrastructure for Enterprise Success
                 </h1>
                 <p className="text-lg text-muted-foreground max-w-xl">
-                  Specialized in designing scalable Azure hybrid deployments and advancing next-generation
-                  wireless communication systems through machine learning research.
+                  TechSight delivers comprehensive cloud infrastructure, managed IT services, and strategic
+                  consultancy to transform enterprise operations. Led by Dr. Chris Nwufo, our team combines
+                  technical excellence with business acumen.
                 </p>
               </div>
 
               <div className="flex flex-wrap gap-4">
                 <Button className="bg-accent hover:bg-accent/90 text-accent-foreground gap-2">
-                  View My Work <ArrowRight size={18} />
+                  Get Started <ArrowRight size={18} />
                 </Button>
                 <Button variant="outline" className="border-accent text-accent hover:bg-secondary">
-                  Download CV
+                  Learn More
                 </Button>
               </div>
 
@@ -104,16 +106,10 @@ export default function Home() {
                   href="#"
                   className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
                 >
-                  <Github size={20} />
-                </a>
-                <a
-                  href="#"
-                  className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
-                >
                   <Linkedin size={20} />
                 </a>
                 <a
-                  href="#"
+                  href="mailto:Mekkyfly02@yahoo.com"
                   className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
                 >
                   <Mail size={20} />
@@ -125,7 +121,7 @@ export default function Home() {
             <div className="relative h-96 lg:h-full min-h-96 rounded-xl overflow-hidden">
               <img
                 src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/hero-network-abstract-KbGVDP2aAEByJs92JZ6Lss.webp"
-                alt="Network visualization representing cloud infrastructure and wireless connectivity"
+                alt="Cloud infrastructure and network connectivity visualization"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
@@ -134,36 +130,142 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About Section */}
-      <section id="about" className="py-20 border-t border-border">
+      {/* Services Section */}
+      <section id="services" className="py-20 border-t border-border">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-            <div className="lg:col-span-1">
-              <h2 className="text-3xl font-bold text-accent mb-4">About Me</h2>
-              <div className="section-divider" />
-            </div>
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold mb-4">Our Services</h2>
+            <div className="section-divider" />
+          </div>
 
-            <div className="lg:col-span-2 space-y-6">
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                I am an IT infrastructure engineer with deep expertise in cloud architecture and hybrid
-                deployments, particularly with Microsoft Azure. My professional focus centers on designing
-                resilient, scalable systems that bridge on-premises infrastructure with cloud-native
-                environments.
-              </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Business IT Support */}
+            <Card className="bg-card border-border p-8 hover-lift">
+              <div className="flex items-start gap-4 mb-6">
+                <div className="p-3 bg-secondary rounded-lg">
+                  <Zap className="text-accent" size={24} />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold">Business IT Support</h3>
+                  <p className="text-sm text-muted-foreground">24/7 Technical Assistance</p>
+                </div>
+              </div>
 
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Beyond infrastructure, I am an academic researcher exploring the frontiers of wireless
-                communication and machine learning. My research specializes in B5G/6G communication systems,
-                where I investigate how deep learning and advanced signal processing can unlock the next
-                generation of wireless networks.
-              </p>
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Proactive system monitoring and maintenance</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Rapid incident response and resolution</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Network and infrastructure support</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Security and compliance management</span>
+                </li>
+              </ul>
+            </Card>
 
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                This dual expertise allows me to bridge the gap between enterprise infrastructure demands
-                and cutting-edge research innovation, creating solutions that are both practically deployable
-                and scientifically rigorous.
-              </p>
-            </div>
+            {/* Managed IT Services */}
+            <Card className="bg-card border-border p-8 hover-lift">
+              <div className="flex items-start gap-4 mb-6">
+                <div className="p-3 bg-secondary rounded-lg">
+                  <Cloud className="text-accent" size={24} />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold">Managed IT Services</h3>
+                  <p className="text-sm text-muted-foreground">End-to-End Infrastructure Management</p>
+                </div>
+              </div>
+
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Cloud infrastructure design and deployment</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Hybrid cloud solutions and migration</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Disaster recovery and business continuity</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Performance optimization and scaling</span>
+                </li>
+              </ul>
+            </Card>
+
+            {/* IT Training & Capacity Development */}
+            <Card className="bg-card border-border p-8 hover-lift">
+              <div className="flex items-start gap-4 mb-6">
+                <div className="p-3 bg-secondary rounded-lg">
+                  <BookOpen className="text-accent" size={24} />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold">IT Training & Development</h3>
+                  <p className="text-sm text-muted-foreground">Upskilling Your Team</p>
+                </div>
+              </div>
+
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Cloud platform certifications (Azure, AWS, GCP)</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Infrastructure and DevOps training</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Security and compliance workshops</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Customized technical training programs</span>
+                </li>
+              </ul>
+            </Card>
+
+            {/* IT Consultancy */}
+            <Card className="bg-card border-border p-8 hover-lift">
+              <div className="flex items-start gap-4 mb-6">
+                <div className="p-3 bg-secondary rounded-lg">
+                  <Users className="text-accent" size={24} />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold">IT Consultancy</h3>
+                  <p className="text-sm text-muted-foreground">Strategic Technology Guidance</p>
+                </div>
+              </div>
+
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Digital transformation strategy</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Infrastructure assessment and planning</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Technology roadmap development</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                  <span>Cost optimization and efficiency analysis</span>
+                </li>
+              </ul>
+            </Card>
           </div>
         </div>
       </section>
@@ -171,264 +273,163 @@ export default function Home() {
       {/* Expertise Section */}
       <section id="expertise" className="py-20 border-t border-border">
         <div className="container">
-          <div className="mb-16">
-            <h2 className="text-4xl font-bold mb-4">Areas of Expertise</h2>
-            <div className="section-divider" />
-          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <div className="lg:col-span-1">
+              <h2 className="text-3xl font-bold text-accent mb-4">Technical Expertise</h2>
+              <div className="section-divider" />
+            </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Infrastructure Expertise */}
-            <Card className="bg-card border-border p-8 hover-lift">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="p-3 bg-secondary rounded-lg">
-                  <Cloud className="text-accent" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold">Cloud Infrastructure</h3>
-                  <p className="text-sm text-muted-foreground">Azure & Hybrid Deployments</p>
-                </div>
-              </div>
-
-              <ul className="space-y-3 text-muted-foreground">
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Azure virtual networking and hybrid connectivity</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Infrastructure as Code (IaC) with Terraform and ARM templates</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Kubernetes orchestration and containerization</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>High-availability and disaster recovery architectures</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Security hardening and compliance frameworks</span>
-                </li>
-              </ul>
-            </Card>
-
-            {/* Wireless Communications */}
-            <Card className="bg-card border-border p-8 hover-lift">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="p-3 bg-secondary rounded-lg">
-                  <Radio className="text-accent" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold">Wireless Communications</h3>
-                  <p className="text-sm text-muted-foreground">B5G/6G Systems</p>
+            <div className="lg:col-span-2 space-y-8">
+              <div>
+                <h3 className="text-xl font-bold mb-4">Cloud Platforms</h3>
+                <div className="flex flex-wrap gap-3">
+                  {["Microsoft Azure", "AWS", "Google Cloud", "Hybrid Cloud", "Multi-cloud"].map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-4 py-2 bg-secondary text-accent rounded-lg text-sm font-medium"
+                    >
+                      {tech}
+                    </span>
+                  ))}
                 </div>
               </div>
 
-              <ul className="space-y-3 text-muted-foreground">
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Signal processing and channel modeling</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Millimeter-wave and terahertz communications</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>MIMO systems and beamforming techniques</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Network optimization and resource allocation</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Spectrum sensing and cognitive radio systems</span>
-                </li>
-              </ul>
-            </Card>
-
-            {/* Machine Learning */}
-            <Card className="bg-card border-border p-8 hover-lift">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="p-3 bg-secondary rounded-lg">
-                  <Brain className="text-accent" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold">Machine Learning & AI</h3>
-                  <p className="text-sm text-muted-foreground">Deep Learning for Communications</p>
+              <div>
+                <h3 className="text-xl font-bold mb-4">Infrastructure & DevOps</h3>
+                <div className="flex flex-wrap gap-3">
+                  {[
+                    "Kubernetes",
+                    "Docker",
+                    "Terraform",
+                    "CI/CD Pipelines",
+                    "Infrastructure as Code",
+                    "Linux/Windows",
+                  ].map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-4 py-2 bg-secondary text-accent rounded-lg text-sm font-medium"
+                    >
+                      {tech}
+                    </span>
+                  ))}
                 </div>
               </div>
 
-              <ul className="space-y-3 text-muted-foreground">
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Deep neural networks for signal detection and classification</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Reinforcement learning for network optimization</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Convolutional and recurrent neural architectures</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Federated learning for distributed systems</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Transfer learning and domain adaptation</span>
-                </li>
-              </ul>
-            </Card>
-
-            {/* Technical Skills */}
-            <Card className="bg-card border-border p-8 hover-lift">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="p-3 bg-secondary rounded-lg">
-                  <Code2 className="text-accent" size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl font-bold">Technical Stack</h3>
-                  <p className="text-sm text-muted-foreground">Tools & Technologies</p>
+              <div>
+                <h3 className="text-xl font-bold mb-4">Security & Compliance</h3>
+                <div className="flex flex-wrap gap-3">
+                  {["Identity & Access", "Network Security", "Data Protection", "Compliance", "Auditing"].map(
+                    (tech) => (
+                      <span
+                        key={tech}
+                        className="px-4 py-2 bg-secondary text-accent rounded-lg text-sm font-medium"
+                      >
+                        {tech}
+                      </span>
+                    )
+                  )}
                 </div>
               </div>
-
-              <ul className="space-y-3 text-muted-foreground">
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Languages: Python, C++, Go, PowerShell, Bash</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>ML Frameworks: TensorFlow, PyTorch, Keras</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Cloud: Azure, AWS, GCP</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>DevOps: Docker, Kubernetes, CI/CD pipelines</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-accent mt-1">•</span>
-                  <span>Simulation: MATLAB, GNU Radio, ns-3</span>
-                </li>
-              </ul>
-            </Card>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Research Section */}
-      <section id="research" className="py-20 border-t border-border">
+      {/* Leadership Section - Dr. Chris Nwufo */}
+      <section id="team" className="py-20 border-t border-border">
         <div className="container">
           <div className="mb-16">
-            <h2 className="text-4xl font-bold mb-4">Research & Publications</h2>
+            <h2 className="text-4xl font-bold mb-4">Leadership</h2>
             <div className="section-divider" />
           </div>
 
-          <div className="grid grid-cols-1 gap-8">
-            {/* Research Focus Areas */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="relative">
-                <img
-                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/wireless-6g-research-2Sqh73dBRtZ77TWDjwYgfJ.webp"
-                  alt="Wireless communication and 6G technology visualization"
-                  className="w-full h-64 object-cover rounded-lg"
-                />
-              </div>
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-2xl font-bold mb-3">B5G/6G Communication Systems</h3>
-                  <p className="text-muted-foreground">
-                    Investigating advanced signal processing and machine learning techniques for next-generation
-                    wireless networks. Focus areas include intelligent reflecting surfaces (IRS), terahertz
-                    communications, and semantic communication systems.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-2xl font-bold mb-3">Deep Learning for Signal Processing</h3>
-                  <p className="text-muted-foreground">
-                    Developing neural network architectures for channel estimation, signal detection, and
-                    resource allocation in wireless systems. Exploring physics-informed neural networks for
-                    communication applications.
-                  </p>
-                </div>
-              </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            {/* Profile Image */}
+            <div className="relative h-96 lg:h-full min-h-96 rounded-xl overflow-hidden">
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/azure-infrastructure-visual-JuuiM6fST8vgFhHdypn3DT.webp"
+                alt="Dr. Chris Nwufo - Founder & Lead"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
             </div>
 
-            {/* ML/DL Research */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="space-y-6 order-2 md:order-1">
-                <div>
-                  <h3 className="text-2xl font-bold mb-3">Machine Learning for Network Optimization</h3>
-                  <p className="text-muted-foreground">
-                    Applying reinforcement learning and federated learning to distributed network optimization
-                    problems. Research includes spectrum sharing, interference management, and dynamic resource
-                    allocation.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="text-2xl font-bold mb-3">Edge Intelligence & Federated Learning</h3>
-                  <p className="text-muted-foreground">
-                    Developing distributed machine learning frameworks for edge computing environments. Focus on
-                    privacy-preserving learning and communication-efficient algorithms for wireless networks.
-                  </p>
-                </div>
+            {/* Profile Content */}
+            <div className="space-y-6">
+              <div>
+                <p className="text-accent text-sm font-medium mb-2">FOUNDER & TECHNICAL LEAD</p>
+                <h3 className="text-4xl font-bold mb-2">Dr. Chris Nwufo</h3>
+                <p className="text-lg text-muted-foreground">
+                  Cloud Infrastructure Engineer & Academic Researcher
+                </p>
               </div>
 
-              <div className="relative order-1 md:order-2">
-                <img
-                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/machine-learning-visualization-nKBnw6t7rw7yyxZbH4aHxZ.webp"
-                  alt="Machine learning and deep learning visualization"
-                  className="w-full h-64 object-cover rounded-lg"
-                />
-              </div>
-            </div>
+              <p className="text-muted-foreground leading-relaxed">
+                Dr. Chris Nwufo is an accomplished IT infrastructure engineer with deep expertise in cloud
+                architecture and hybrid deployments, particularly with Microsoft Azure. With a background in
+                both enterprise infrastructure and academic research, Dr. Nwufo brings a unique perspective to
+                solving complex business challenges through technology.
+              </p>
 
-            {/* Publications Placeholder */}
-            <div className="bg-card border border-border rounded-lg p-8">
-              <h3 className="text-2xl font-bold mb-6">Recent Publications</h3>
               <div className="space-y-4">
-                <div className="flex items-start justify-between gap-4 pb-4 border-b border-border">
-                  <div>
-                    <p className="font-semibold">Deep Learning-Based Channel Estimation for Massive MIMO Systems</p>
-                    <p className="text-sm text-muted-foreground mt-1">IEEE Transactions on Communications, 2024</p>
-                  </div>
-                  <Button variant="ghost" size="sm" className="text-accent hover:text-accent/80">
-                    <ExternalLink size={18} />
-                  </Button>
+                <div>
+                  <h4 className="font-bold text-accent mb-2">Professional Focus</h4>
+                  <ul className="space-y-2 text-muted-foreground">
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                      <span>Azure cloud infrastructure and hybrid deployments</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                      <span>Enterprise IT transformation and optimization</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                      <span>Wireless communications and advanced technologies</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                      <span>Machine learning applications in infrastructure</span>
+                    </li>
+                  </ul>
                 </div>
 
-                <div className="flex items-start justify-between gap-4 pb-4 border-b border-border">
-                  <div>
-                    <p className="font-semibold">Federated Learning for Spectrum Sharing in 6G Networks</p>
-                    <p className="text-sm text-muted-foreground mt-1">IEEE Journal on Selected Areas in Communications, 2024</p>
-                  </div>
-                  <Button variant="ghost" size="sm" className="text-accent hover:text-accent/80">
-                    <ExternalLink size={18} />
-                  </Button>
-                </div>
-
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="font-semibold">Intelligent Reflecting Surfaces: Channel Estimation and Beamforming</p>
-                    <p className="text-sm text-muted-foreground mt-1">IEEE Wireless Communications Letters, 2023</p>
-                  </div>
-                  <Button variant="ghost" size="sm" className="text-accent hover:text-accent/80">
-                    <ExternalLink size={18} />
-                  </Button>
+                <div>
+                  <h4 className="font-bold text-accent mb-2">Academic Research</h4>
+                  <p className="text-muted-foreground">
+                    Beyond infrastructure, Dr. Nwufo conducts research in wireless communications, B5G/6G
+                    systems, and machine learning for communication networks, bringing cutting-edge innovation
+                    to enterprise solutions.
+                  </p>
                 </div>
               </div>
+
+              <div className="flex gap-4 pt-4">
+                <a
+                  href="mailto:Mekkyfly02@yahoo.com"
+                  className="flex items-center gap-2 px-6 py-3 bg-accent text-accent-foreground rounded-lg hover:bg-accent/90 transition-smooth"
+                >
+                  <Mail size={18} />
+                  Contact
+                </a>
+                <a
+                  href="#"
+                  className="flex items-center gap-2 px-6 py-3 border border-accent text-accent rounded-lg hover:bg-secondary transition-smooth"
+                >
+                  <Linkedin size={18} />
+                  LinkedIn
+                </a>
+              </div>
             </div>
+          </div>
+
+          {/* Future Team Section */}
+          <div className="mt-16 p-8 bg-secondary rounded-lg border border-border">
+            <p className="text-muted-foreground">
+              <span className="text-accent font-semibold">Growing Team:</span> TechSight is expanding its
+              leadership team. We're actively recruiting experienced cloud architects, infrastructure engineers,
+              and IT consultants to join our mission of delivering excellence in enterprise technology solutions.
+            </p>
           </div>
         </div>
       </section>
@@ -438,42 +439,44 @@ export default function Home() {
         <div className="container">
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div>
-              <h2 className="text-4xl font-bold mb-4">Let's Connect</h2>
+              <h2 className="text-4xl font-bold mb-4">Let's Transform Your Infrastructure</h2>
               <p className="text-lg text-muted-foreground">
-                Interested in collaboration, research opportunities, or discussing infrastructure and wireless
-                communications? I'd love to hear from you.
+                Ready to modernize your IT infrastructure, migrate to the cloud, or upskill your team? Contact
+                TechSight today to discuss your enterprise needs.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button className="bg-accent hover:bg-accent/90 text-accent-foreground gap-2">
+              <a
+                href="mailto:Mekkyfly02@yahoo.com"
+                className="inline-flex items-center justify-center px-8 py-3 bg-accent hover:bg-accent/90 text-accent-foreground rounded-lg gap-2 transition-smooth"
+              >
                 <Mail size={18} />
                 Send Email
-              </Button>
+              </a>
               <Button variant="outline" className="border-accent text-accent hover:bg-secondary">
-                Schedule a Call
+                Schedule Consultation
               </Button>
             </div>
 
-            <div className="flex justify-center gap-6 pt-8">
-              <a
-                href="#"
-                className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
-              >
-                <Github size={20} />
-              </a>
-              <a
-                href="#"
-                className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
-              >
-                <Linkedin size={20} />
-              </a>
-              <a
-                href="#"
-                className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
-              >
-                <Mail size={20} />
-              </a>
+            <div className="pt-8">
+              <p className="text-muted-foreground mb-6">
+                <span className="font-semibold text-accent">Email:</span> Mekkyfly02@yahoo.com
+              </p>
+              <div className="flex justify-center gap-6">
+                <a
+                  href="#"
+                  className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
+                >
+                  <Linkedin size={20} />
+                </a>
+                <a
+                  href="mailto:Mekkyfly02@yahoo.com"
+                  className="p-3 bg-secondary rounded-lg hover:bg-secondary/80 hover:text-accent transition-smooth"
+                >
+                  <Mail size={20} />
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -483,7 +486,7 @@ export default function Home() {
       <footer className="border-t border-border py-8 bg-secondary/30">
         <div className="container flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024 Professional Portfolio. All rights reserved.
+            © 2024 TechSight. Cloud and ICT Infrastructure Services for Enterprises.
           </p>
           <div className="flex gap-6 text-sm text-muted-foreground">
             <a href="#" className="hover:text-accent transition-smooth">
