@@ -52,6 +52,9 @@ export default function Home() {
             <a href="#expertise" className="text-sm hover:text-accent transition-smooth">
               Expertise
             </a>
+            <a href="#case-studies" className="text-sm hover:text-accent transition-smooth">
+              Case Studies
+            </a>
             <a href="#team" className="text-sm hover:text-accent transition-smooth">
               Leadership
             </a>
@@ -328,6 +331,360 @@ export default function Home() {
                       </span>
                     )
                   )}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Case Studies Section */}
+      <section id="case-studies" className="py-20 border-t border-border">
+        <div className="container">
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold mb-4">Case Studies</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl">
+              Real-world examples of how TechSight has transformed enterprise operations across education,
+              healthcare, and financial services sectors.
+            </p>
+            <div className="section-divider mt-4" />
+          </div>
+
+          {/* Case Study 1: University Digital Transformation */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20 items-center">
+            <div className="space-y-6">
+              <div>
+                <span className="text-accent text-sm font-medium">EDUCATION SECTOR</span>
+                <h3 className="text-3xl font-bold mt-2">University Digital Transformation Initiative</h3>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Challenge</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Legacy on-premises infrastructure unable to support remote learning and collaboration</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Inconsistent student and faculty experience across 5 campuses</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>High IT operational costs with limited scalability</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Data security and compliance concerns with sensitive student information</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Solution</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Migrated to Azure hybrid cloud with unified identity management</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Deployed Microsoft Teams and SharePoint for seamless collaboration</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Implemented automated backup and disaster recovery systems</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Established FERPA-compliant data governance framework</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Key Outcomes</h4>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">45%</p>
+                    <p className="text-sm text-muted-foreground">Reduction in IT costs</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">99.95%</p>
+                    <p className="text-sm text-muted-foreground">System uptime achieved</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">5000+</p>
+                    <p className="text-sm text-muted-foreground">Users supported seamlessly</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">6 weeks</p>
+                    <p className="text-sm text-muted-foreground">Full deployment time</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative h-96 rounded-xl overflow-hidden">
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/azure-infrastructure-visual-JuuiM6fST8vgFhHdypn3DT.webp"
+                alt="University cloud infrastructure transformation"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+            </div>
+          </div>
+
+          {/* Case Study 2: Healthcare Provider Network Integration */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20 items-center">
+            <div className="relative h-96 rounded-xl overflow-hidden order-2 lg:order-1">
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/wireless-6g-research-2Sqh73dBRtZ77TWDjwYgfJ.webp"
+                alt="Healthcare network integration"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+            </div>
+
+            <div className="space-y-6 order-1 lg:order-2">
+              <div>
+                <span className="text-accent text-sm font-medium">HEALTHCARE SECTOR</span>
+                <h3 className="text-3xl font-bold mt-2">Multi-Hospital Network Integration</h3>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Challenge</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Fragmented IT systems across 8 hospitals with incompatible EHR platforms</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Patient data silos preventing coordinated care delivery</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>HIPAA compliance challenges and security vulnerabilities</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Network latency affecting critical clinical operations</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Solution</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Built secure Azure hybrid network connecting all hospital locations</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Implemented unified patient data repository with real-time synchronization</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Deployed end-to-end encryption and HIPAA-compliant access controls</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Optimized network performance with Azure ExpressRoute</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Key Outcomes</h4>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">87%</p>
+                    <p className="text-sm text-muted-foreground">Faster patient data access</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">100%</p>
+                    <p className="text-sm text-muted-foreground">HIPAA compliance</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">8 hospitals</p>
+                    <p className="text-sm text-muted-foreground">Unified network</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">12 weeks</p>
+                    <p className="text-sm text-muted-foreground">Implementation time</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Case Study 3: Financial Services Digital Banking */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20 items-center">
+            <div className="space-y-6">
+              <div>
+                <span className="text-accent text-sm font-medium">FINANCIAL SERVICES</span>
+                <h3 className="text-3xl font-bold mt-2">Digital Banking Platform Migration</h3>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Challenge</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Monolithic legacy banking system unable to scale for growing customer base</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Regulatory compliance requirements (SOX, PCI-DSS) difficult to maintain</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Slow time-to-market for new digital banking features</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>High infrastructure costs and limited disaster recovery capabilities</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Solution</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Architected microservices-based banking platform on Azure</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Implemented containerized deployment with Kubernetes orchestration</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Deployed multi-region active-active architecture for resilience</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Established automated compliance monitoring and audit trails</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Key Outcomes</h4>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">60%</p>
+                    <p className="text-sm text-muted-foreground">Infrastructure cost reduction</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">99.99%</p>
+                    <p className="text-sm text-muted-foreground">Uptime SLA achieved</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">3x faster</p>
+                    <p className="text-sm text-muted-foreground">Feature deployment</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">100%</p>
+                    <p className="text-sm text-muted-foreground">Regulatory compliant</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative h-96 rounded-xl overflow-hidden">
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/machine-learning-visualization-nKBnw6t7rw7yyxZbH4aHxZ.webp"
+                alt="Financial services digital banking platform"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+            </div>
+          </div>
+
+          {/* Case Study 4: Online Learning Platform for Educational Institution */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="relative h-96 rounded-xl overflow-hidden order-2 lg:order-1">
+              <img
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663441141212/C8r6kMGBEFNKQ9BW2vJSVL/hero-network-abstract-KbGVDP2aAEByJs92JZ6Lss.webp"
+                alt="Online learning platform infrastructure"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+            </div>
+
+            <div className="space-y-6 order-1 lg:order-2">
+              <div>
+                <span className="text-accent text-sm font-medium">EDUCATION SECTOR</span>
+                <h3 className="text-3xl font-bold mt-2">Scalable Online Learning Platform</h3>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Challenge</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Rapid growth in online student enrollment overwhelming existing infrastructure</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Video streaming and content delivery causing performance bottlenecks</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Limited analytics to track student engagement and learning outcomes</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-accent mt-1">•</span>
+                    <span>Unpredictable costs with manual server provisioning</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Solution</h4>
+                <ul className="space-y-2 text-muted-foreground">
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Deployed auto-scaling infrastructure on Azure with CDN for content delivery</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Implemented video streaming optimization and adaptive bitrate technology</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Integrated advanced analytics and learning management system (LMS)</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <CheckCircle2 size={18} className="text-accent mt-0.5 flex-shrink-0" />
+                    <span>Automated infrastructure provisioning with Infrastructure as Code</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 className="font-bold text-accent mb-3">Key Outcomes</h4>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">10x</p>
+                    <p className="text-sm text-muted-foreground">Capacity increase</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">92%</p>
+                    <p className="text-sm text-muted-foreground">Cost optimization</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">50,000+</p>
+                    <p className="text-sm text-muted-foreground">Concurrent users</p>
+                  </div>
+                  <div className="bg-secondary p-4 rounded-lg">
+                    <p className="text-2xl font-bold text-accent">98%</p>
+                    <p className="text-sm text-muted-foreground">Uptime SLA</p>
+                  </div>
                 </div>
               </div>
             </div>
